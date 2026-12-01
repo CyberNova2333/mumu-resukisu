@@ -94,6 +94,8 @@ mumu-resukisu profile --profile targets/mumu-android15-x86_64/profile.json
 
 ## 许可与致谢
 
+**文档的独立授权：** 由 CyberNova 原创并享有相应许可权、纳入官方文档站的文档内容，在保留原有效许可的同时，另行依据 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授权，计划通过 [统一文档站](https://docs.cbnv.me/mumu-resukisu/) 集中发布。此项非排他性授权不扩展至软件代码、第三方材料或单独授权资产，不撤销或限制既有许可；授权范围与贡献要求见 [ASSETS_LICENSES.md](ASSETS_LICENSES.md) 和 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
 - **混合许可证说明**：独立工具脚本、主机控制器与文档采用 **AGPLv3**（见 [LICENSE](LICENSE)）；`native/driver/` 衍生内核补丁与 `native/images/system-edit.c` 保留 **GPLv2-only**。完整组件归属与限制见 [THIRD_PARTY.md](THIRD_PARTY.md) 与 [SECURITY.md](SECURITY.md)。
 - **上游来源**：衍生原生补丁基线源自 `ReSukiSU/ReSukiSU`（官方发布已迁移至 `Baka-SU/BakaSU`）及 Android Common Kernel（ACK）。本项目不分发原始内核、模拟器磁盘镜像或第三方 APK；贡献流程与测试约定见 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [AGENTS.md](AGENTS.md)。
 - **安全红线**：严格隔离受忽略目录 `.local/`、`inputs/`、`build/`、`bindings/` 与 `.state/`，禁止将个人实例身份、原始镜像或本机运行日志提交至公开仓库。
