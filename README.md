@@ -94,7 +94,7 @@ mumu-resukisu profile --profile targets/mumu-android15-x86_64/profile.json
 
 ## 许可与致谢
 
-**文档的独立授权：** 由 CyberNova 原创并享有相应许可权、纳入官方文档站的文档内容，在保留原有效许可的同时，另行依据 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授权，计划通过 [统一文档站](https://docs.cbnv.me/mumu-resukisu/) 集中发布。此项非排他性授权不扩展至软件代码、第三方材料或单独授权资产，不撤销或限制既有许可；授权范围与贡献要求见 [ASSETS_LICENSES.md](ASSETS_LICENSES.md) 和 [CONTRIBUTING.md](CONTRIBUTING.md)。
+**文档独立许可：** `docs-site/` 与 `repo-docs/` 中纳入官方文档站的原创文档内容，在保留原有效许可的同时，另行依据 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供，计划通过 [统一文档站](https://docs.cbnv.me/mumu-resukisu/) 集中发布。该许可不扩展至软件代码、第三方材料或独立字体/脚本资产，不撤销或限制既有许可；边界说明见 [ASSETS_LICENSES.md](ASSETS_LICENSES.md) 和 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 - **软件开源协议**：本项目仓库中的原创工具脚本、主机控制器、独立用户态 C 辅助工具、`native/driver/` 内核适配补丁与 `native/images/system-edit.c` 均采用 **GNU General Public License v2.0 only (`GPL-2.0-only`)**（见 [LICENSE](LICENSE)）。上游与外部依赖归属及边界见 [THIRD_PARTY.md](THIRD_PARTY.md)、[ASSETS_LICENSES.md](ASSETS_LICENSES.md) 与 [SECURITY.md](SECURITY.md)。
 - **上游来源**：衍生原生补丁基线源自 `ReSukiSU/ReSukiSU`（官方发布已迁移至 `Baka-SU/BakaSU`，其内核侧为 `GPL-2.0-only`，项目根目录管理器/daemon 为 `GPL-3.0`，本仓仅保存补丁与接口摘要、不引入 GPLv3 代码）及 Android Common Kernel（ACK）。本项目不分发原始内核、模拟器磁盘镜像或第三方 APK；贡献流程与测试约定见 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [AGENTS.md](AGENTS.md)。

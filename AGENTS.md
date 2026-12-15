@@ -30,6 +30,6 @@ Read current source, scripts and tests before treating the guide as implementati
 ## 文档维护与发布边界 / Documentation publication boundary
 
 - 本仓库文档源码为唯一维护源；统一文档站仅收集经批准的编译产物，不建立第二份 Markdown 源码。
-- 仅对具有明确授权的原创文档内容适用 CC BY-SA 4.0 独立授权；具体范围见 `ASSETS_LICENSES.md` 与 `CONTRIBUTING.md`。软件代码继续遵循 `GPL-2.0-only`。
+- `docs-site/` 与 `repo-docs/` 中纳入官方文档站的原创文档表达同时适用 CC BY-SA 4.0，具体边界见 `ASSETS_LICENSES.md` 与 `CONTRIBUTING.md`；软件代码遵循 `GPL-2.0-only`。
 - 修复文档必须回到本项目；不得手工修改中央生成页面或未经授权跨仓提交。发布与域名切换遵循本项目现有分支和部署门禁。
 - 记录来源提交、构建及许可校验结果；未获公开批准的内容不得进入公开产物。文档构建不能代替业务验收。
