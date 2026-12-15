@@ -13,4 +13,4 @@ This page is an English entry point synced from the Chinese engineering guide in
 - **Code & Evidence**: [Code Map](/en/docs/code-map) · [Source Evidence](/en/docs/source-evidence) · [Staged Validation & Decisions](/en/docs/validation)
 - **Review, Glossary & History**: [Quality Review](/en/docs/quality-review) · [Glossary](/en/docs/glossary) · [Sync Changelog](/en/docs/change-log)
 
-Independent tools are licensed under **AGPLv3** with Additional Terms (`LICENSE-ADDITIONAL_TERMS-zh-CN.md` / `LICENSE-ADDITIONAL_TERMS-en.md`; assets in `ASSETS_LICENSES.md`); inherited kernel patches and `native/images/system-edit.c` retain **GPLv2-only**. See root `THIRD_PARTY.md` for full attributions.
+Software components (independent tools, `native/images/system-edit.c`, and `native/driver/` kernel patches) are licensed under **GPL-2.0-only** (`LICENSE`); documentation and static web assets in `docs-site/` retain their separate licenses recorded in `ASSETS_LICENSES.md`. See root `THIRD_PARTY.md` for full attributions.

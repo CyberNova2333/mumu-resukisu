@@ -1,7 +1,7 @@
-# This file is part of MuMu ReSukiSU and is licensed under GNU AGPLv3 with Additional Terms (see LICENSE and LICENSE-ADDITIONAL_TERMS-zh-CN.md; ref: LICENSE-ADDITIONAL_TERMS-en.md).
+# This file is part of MuMu ReSukiSU and is licensed under GNU GPLv2-only (see LICENSE).
 """Stopped-instance install/restore transactions, with explicit local ownership.
 
-SPDX-License-Identifier: AGPL-3.0-only
+SPDX-License-Identifier: GPL-2.0-only
 """
 from __future__ import annotations
 

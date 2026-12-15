@@ -1,6 +1,6 @@
 #!/system/bin/sh
-# SPDX-License-Identifier: AGPL-3.0-only
-# This file is part of MuMu ReSukiSU and is licensed under GNU AGPLv3 with Additional Terms (see LICENSE and LICENSE-ADDITIONAL_TERMS-zh-CN.md; ref: LICENSE-ADDITIONAL_TERMS-en.md).
+# SPDX-License-Identifier: GPL-2.0-only
+# This file is part of MuMu ReSukiSU and is licensed under GNU GPLv2-only (see LICENSE).
 set -C
 umask 077
 [ ! -e /data/adb/resukisu-migration-test/service-ran ] && [ ! -L /data/adb/resukisu-migration-test/service-ran ] || exit 1

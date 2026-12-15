@@ -27,7 +27,7 @@ Windows 可追加 `--wsl-distro <发行版> --wsl-user <普通用户>`；需要�
 
 构建必须完成六组既有 ASAN／UBSAN 主机模型、新增原厂迁移模型、32 位调用者模型、11 项直接 FD 模型、非特权宿主拒绝门禁及静态 ELF 检查，才能记录 `host_tests_passed_not_device_validated`。迁移模型包含 18 项临时文件用例，覆盖备份冲突、输入变化和失败后重试。模型模拟的是接口返回或 root 元数据，实际文件操作位于临时目录；它们不证明真实断电恢复或 Android 设备验收。
 
-`prestage/`、`probes/`、`common/` 为本项目独立编写的辅助程序。`driver/` 的上游内核补丁按其自身许可处理，不能套用辅助程序的 AGPLv3 标记。详细清单见[第三方来源与许可](../THIRD_PARTY.md)。
+`prestage/`、`probes/`、`common/` 为本项目独立编写的辅助程序，采用 `GPL-2.0-only`。`driver/` 的内核增量补丁同样遵循 `GPL-2.0-only` 并保留上游版权与出处。详细清单见[第三方来源与许可](../THIRD_PARTY.md)。
 
 ## 登记后续官方版本
 

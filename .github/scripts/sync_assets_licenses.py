@@ -64,7 +64,7 @@ AI_CANONICAL_RULES: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\bcursor\b", re.I), "Cursor"),
 ]
 ROLE_ORDER = ("Committer", "Author", "Co-authored-by")
-CONSENT_NO = "[附加条款：未发表意见]"
+CONSENT_NO = "[许可：待核实归属/范围]"
 
 
 def log(msg: str) -> None:
@@ -747,8 +747,8 @@ def sync_manifest(
         )
         new_12.append(
             f"| `{aid}`；`{pid}` | {dname}（尚未核实实际声明主体与代表权限） | "
-            f"见本仓库 Git 历史中对应提交（待核实） | 未覆盖（尚无可核实明确同意；自动化工作流不代授同意） | "
-            f"未覆盖（尚无可核实明确授权；不得由提交记录推定） | 尚无可核实明确意见；依 v1.6.7-r4 第 1.7—1.9 款保留原基础许可边界 |"
+            f"见本仓库 Git 历史中对应提交（待核实） | 待核实（自动化工作流仅登记 Git 记录） | "
+            f"待核实（不推定独立文档站授权） | 尚无可核实补充声明；按项目既有基础许可（`GPL-2.0-only`）处理 |"
         )
         _add_human_row(set(ent["keys"]), set(ent["ghids"]))
         added_items.append({"kind": "human", "id": pid, "name": dname, "roles": roles, "commit": ent["first_sha"][:8]})
@@ -770,7 +770,7 @@ def sync_manifest(
             f"| `{tid}`；{safe_aname}（AI 编程辅助工具） | {acct} | "
             f"在人类维护者指令、审阅与提交操作下参与工程辅助（Git 字段角色：{roles}） | "
             f"见本仓库 Git 提交历史 `Co-authored-by` / 工具记录 | 待关联实际人类主体（工具本身非版权许可授权主体） | "
-            f"由工作流自 Git 历史自动登记；工具本身不标注附加条款同意状态，依 v1.6.7-r4 第 1.4、1.8 款处理 |"
+            f"由工作流自 Git 历史自动登记；工具本身不作为独立版权或授权主体 |"
         )
         agent_keys.add(f"name:{agent['ckey']}")
         agent_keys.update(f"email:{em}" for em in agent["all_emails"])

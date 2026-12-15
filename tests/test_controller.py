@@ -1,6 +1,6 @@
 """Real temporary Windows files; fake manager, no emulator operations.
 
-SPDX-License-Identifier: AGPL-3.0-only
+SPDX-License-Identifier: GPL-2.0-only
 """
 import contextlib
 import copy

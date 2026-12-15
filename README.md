@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11%2B-blue.svg" alt="Python 3.11+" /></a>
-  <a href="THIRD_PARTY.md"><img src="https://img.shields.io/badge/License-AGPLv3%20%2F%20GPLv2--only-orange.svg" alt="License: AGPLv3 &amp; GPLv2" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv2--only-blue.svg" alt="License: GPL-2.0-only" /></a>
 </p>
 
 <p align="center">
@@ -96,8 +96,6 @@ mumu-resukisu profile --profile targets/mumu-android15-x86_64/profile.json
 
 **文档的独立授权：** 由 CyberNova 原创并享有相应许可权、纳入官方文档站的文档内容，在保留原有效许可的同时，另行依据 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授权，计划通过 [统一文档站](https://docs.cbnv.me/mumu-resukisu/) 集中发布。此项非排他性授权不扩展至软件代码、第三方材料或单独授权资产，不撤销或限制既有许可；授权范围与贡献要求见 [ASSETS_LICENSES.md](ASSETS_LICENSES.md) 和 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-- **混合许可证说明**：独立工具脚本、主机控制器与文档采用 **AGPLv3**（见 [LICENSE](LICENSE)）；`native/driver/` 衍生内核补丁与 `native/images/system-edit.c` 保留 **GPLv2-only**。完整组件归属与限制见 [THIRD_PARTY.md](THIRD_PARTY.md) 与 [SECURITY.md](SECURITY.md)。
-- **上游来源**：衍生原生补丁基线源自 `ReSukiSU/ReSukiSU`（官方发布已迁移至 `Baka-SU/BakaSU`）及 Android Common Kernel（ACK）。本项目不分发原始内核、模拟器磁盘镜像或第三方 APK；贡献流程与测试约定见 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [AGENTS.md](AGENTS.md)。
+- **软件开源协议**：本项目仓库中的原创工具脚本、主机控制器、独立用户态 C 辅助工具、`native/driver/` 内核适配补丁与 `native/images/system-edit.c` 均采用 **GNU General Public License v2.0 only (`GPL-2.0-only`)**（见 [LICENSE](LICENSE)）。上游与外部依赖归属及边界见 [THIRD_PARTY.md](THIRD_PARTY.md)、[ASSETS_LICENSES.md](ASSETS_LICENSES.md) 与 [SECURITY.md](SECURITY.md)。
+- **上游来源**：衍生原生补丁基线源自 `ReSukiSU/ReSukiSU`（官方发布已迁移至 `Baka-SU/BakaSU`，其内核侧为 `GPL-2.0-only`，项目根目录管理器/daemon 为 `GPL-3.0`，本仓仅保存补丁与接口摘要、不引入 GPLv3 代码）及 Android Common Kernel（ACK）。本项目不分发原始内核、模拟器磁盘镜像或第三方 APK；贡献流程与测试约定见 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [AGENTS.md](AGENTS.md)。
 - **安全红线**：严格隔离受忽略目录 `.local/`、`inputs/`、`build/`、`bindings/` 与 `.state/`，禁止将个人实例身份、原始镜像或本机运行日志提交至公开仓库。
-
-- **附加条款与资产规则**：本项目依据 GNU AGPLv3 第 7 条适用 [`LICENSE-ADDITIONAL_TERMS-zh-CN.md`](LICENSE-ADDITIONAL_TERMS-zh-CN.md)（英文参考译文：[`LICENSE-ADDITIONAL_TERMS-en.md`](LICENSE-ADDITIONAL_TERMS-en.md)，以简体中文完整版正文为准），对来源陈述、修改标识、禁止冒充、扩展模块有条件附加许可及项目标识边界作出补充说明；工程落地参考见 [`IMPLEMENTATION-GUIDE.zh-en.md`](IMPLEMENTATION-GUIDE.zh-en.md)，人员署名、AI 辅助工具、上游/第三方代码及独立美术字体与标识资产综合清单见 [`ASSETS_LICENSES.md`](ASSETS_LICENSES.md)。附加要求与第 9.5–9.6 款附加许可豁免均分别核实相应版权持有人有效授权，未取得该等授权的第三方或上游材料仍受其原有有效许可约束。

@@ -1,5 +1,5 @@
-/* SPDX-License-Identifier: AGPL-3.0-only */
-// This file is part of MuMu ReSukiSU and is licensed under GNU AGPLv3 with Additional Terms (see LICENSE and LICENSE-ADDITIONAL_TERMS-zh-CN.md; ref: LICENSE-ADDITIONAL_TERMS-en.md).
+/* SPDX-License-Identifier: GPL-2.0-only */
+// This file is part of MuMu ReSukiSU and is licensed under GNU GPLv2-only (see LICENSE).
 /* Included after the shared file helpers. The only recognized predecessor is
  * the pinned stock daemon. No content is executed and no unknown file is removed. */
 #ifndef STOCK_FAULT_POINT

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: AGPL-3.0-only
-# This file is part of MuMu ReSukiSU and is licensed under GNU AGPLv3 with Additional Terms (see LICENSE and LICENSE-ADDITIONAL_TERMS-zh-CN.md; ref: LICENSE-ADDITIONAL_TERMS-en.md).
+# SPDX-License-Identifier: GPL-2.0-only
+# This file is part of MuMu ReSukiSU and is licensed under GNU GPLv2-only (see LICENSE).
 """Build fixed-target helpers and run host models. Never connects to Android."""
 from __future__ import annotations
 import argparse
@@ -92,7 +92,7 @@ def verify_catalog():
     require(r['versionCode'] == 35253 and r['uapiVersion'] == 6 and r['signerSha256'] == catalog['fixedOfficialSigner'], 'Catalog identity changed')
     require(r['elfClass'] == 64 and r['elfMachine'] == 62 and r['elfType'] == 3, 'Catalog architecture changed')
     h = DAEMON_SHA
-    body = '/* SPDX-License-Identifier: AGPL-3.0-only */\nstruct supported_daemon {size_t size;unsigned uapi;unsigned char hash[32];const char *hex;};\nstatic const struct supported_daemon catalog[]={\n'
+    body = '/* SPDX-License-Identifier: GPL-2.0-only */\nstruct supported_daemon {size_t size;unsigned uapi;unsigned char hash[32];const char *hex;};\nstatic const struct supported_daemon catalog[]={\n'
     body += '{'+str(DAEMON_BYTES)+',6,{'+','.join('0x'+h[i:i+2] for i in range(0,64,2))+'},"'+h+'"},\n};\n#define CATALOG_COUNT 1U\n'
     require((NATIVE / 'prestage/catalog.h').read_text() == body, 'Frozen compiled catalog differs from JSON')
     return catalog

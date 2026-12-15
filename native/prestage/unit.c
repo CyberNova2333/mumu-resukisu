@@ -1,5 +1,5 @@
-/* SPDX-License-Identifier: AGPL-3.0-only */
-// This file is part of MuMu ReSukiSU and is licensed under GNU AGPLv3 with Additional Terms (see LICENSE and LICENSE-ADDITIONAL_TERMS-zh-CN.md; ref: LICENSE-ADDITIONAL_TERMS-en.md).
+/* SPDX-License-Identifier: GPL-2.0-only */
+// This file is part of MuMu ReSukiSU and is licensed under GNU GPLv2-only (see LICENSE).
 /* Fixtures stay owned by the ordinary host user. Only their returned uid/gid
  * metadata is modeled as root for exercising the privileged branch offline. */
 #define _GNU_SOURCE

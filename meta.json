@@ -15,7 +15,7 @@
   "repository": "https://github.com/CyberNova2333/mumu-resukisu",
   "homepage": "https://mumu-resukisu.cbnv.me",
   "docsUrl": "https://mumu-resukisu.cbnv.me/docs/",
-  "license": "AGPL-3.0-only",
+  "license": "GPL-2.0-only",
   "primaryLanguage": "Python",
   "techStack": [
     "Python 3.11+",
@@ -58,8 +58,5 @@
       "en": "Install, rollback, and su checks completed for the target Android 15 x86_64 emulator build."
     }
   },
-  "additionalTermsConsent": {
-    "CyberNova": true
-  },
-  "updatedAt": "2026-11-17"
+  "updatedAt": "2026-12-15"
 }

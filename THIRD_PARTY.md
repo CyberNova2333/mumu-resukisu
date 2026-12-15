@@ -1,16 +1,16 @@
 # 来源与许可
 
-本仓库是多许可源码集合。独立编写的 Python 工具、启动加载器、用户态辅助程序和测试按 AGPL-3.0-only 发布，全文见 [LICENSE](LICENSE)。内核适配补丁和镜像编辑器按下表分别处理；根许可不改变上游文件原有许可。
+本仓库第一方软件代码（独立编写的 Python 工具、启动加载器、用户态辅助程序、主机测试、`native/images/system-edit.c` 与 `native/driver/` 内核适配补丁）统一采用 **GPL-2.0-only** 发布，全文见 [LICENSE](LICENSE)。第三方字体、文档站前端资产与外部参考组件按各自原有许可保留边界；根许可不改变上游文件原有许可。
 
 | 范围 | 来源与固定基线 | 本仓库处理 |
 | --- | --- | --- |
-| `native/driver/` 中 ReSukiSU 内核适配补丁 | ReSukiSU 提交 `5785bdb8091304322f597f67d50e0b79f9815cb2`；其 [kernel/LICENSE](https://github.com/ReSukiSU/ReSukiSU/blob/5785bdb8091304322f597f67d50e0b79f9815cb2/kernel/LICENSE) 为 GPLv2 | 补丁保留原文件上下文与版权，新增适配按 GPL-2.0-only；上游完整源码由构建者提供，仓库不附带模块二进制。 |
-| `native/driver/` 中 ACK 头文件增量补丁 | 固定 Android Common Kernel 源码，具体提交与 ABI 见对应目标配置 | 保留目标头的 SPDX／版权；只存必要增量，不把整份 Linux 头改标为 GPLv3。 |
-| `native/loader/`、`native/prestage/`、`native/probes/`、`native/common/`、`native/tools/frida/` | 本次适配任务编写的独立程序与主机测试 | AGPL-3.0-only。共享 SHA256 实现从本项目先前加载器提取，是独立实现而非复制的第三方密码库；固定算法常量不表示引入了外部库。 |
-| `native/images/system-edit.c` | 本项目使用 libext2fs API 编写的镜像编辑器 | GPL-2.0-only，单独构建。libext2fs 的具体文件混有 LGPLv2、GPLv2；以所用发行版和上游 [NOTICE](https://github.com/tytso/e2fsprogs/blob/master/NOTICE) 为准，不假定整个库是单一宽松许可。 |
-| 配套管理器与 daemon | ReSukiSU 同一固定发行版；项目根 [LICENSE](https://github.com/ReSukiSU/ReSukiSU/blob/5785bdb8091304322f597f67d50e0b79f9815cb2/LICENSE) 为 GPLv3，子目录可有不同条款 | 仅保存版本、摘要和接口约束，不复制 APK 或 `.so`；来源鉴别不能代替对应源码义务。 |
+| `native/driver/` 中 ReSukiSU 内核适配补丁 | ReSukiSU 提交 `5785bdb8091304322f597f67d50e0b79f9815cb2`；其 [kernel/LICENSE](https://github.com/ReSukiSU/ReSukiSU/blob/5785bdb8091304322f597f67d50e0b79f9815cb2/kernel/LICENSE) 为 GPLv2 | 补丁保留原文件上下文与版权，新增适配按 `GPL-2.0-only`；上游完整源码由构建者提供，仓库不附带模块二进制。 |
+| `native/driver/` 中 ACK 头文件增量补丁 | 固定 Android Common Kernel 源码，具体提交与 ABI 见对应目标配置 | 保留目标头的 SPDX／版权；只存必要增量，与主项目统一采用 `GPL-2.0-only`。 |
+| `native/loader/`、`native/prestage/`、`native/probes/`、`native/common/`、`native/tools/frida/` | 本次适配任务编写的独立程序与主机测试 | `GPL-2.0-only`。共享 SHA256 实现从本项目先前加载器提取，是独立实现而非复制的第三方密码库；固定算法常量不表示引入了外部库。 |
+| `native/images/system-edit.c` | 本项目使用 libext2fs API 编写的镜像编辑器 | `GPL-2.0-only`，单独构建。libext2fs 的具体文件混有 LGPLv2、GPLv2；以所用发行版和上游 [NOTICE](https://github.com/tytso/e2fsprogs/blob/master/NOTICE) 为准，不假定整个库是单一宽松许可。 |
+| 配套管理器与 daemon | ReSukiSU 同一固定发行版；项目根 [LICENSE](https://github.com/ReSukiSU/ReSukiSU/blob/5785bdb8091304322f597f67d50e0b79f9815cb2/LICENSE) 为 GPLv3，子目录可有不同条款 | 仅保存版本、摘要和接口约束，不复制 APK、`.so` 或 GPLv3 源码（GPLv3 与本仓 `GPL-2.0-only` 不兼容）；来源鉴别不能代替对应源码义务。 |
 
-GPLv2 和 GPLv3 全文分别保存在 [licenses/GPL-2.0.txt](licenses/GPL-2.0.txt) 与 [licenses/GPL-3.0.txt](licenses/GPL-3.0.txt)。这些许可文本保留原文，不受本项目源码标记覆盖。
+GPLv2 全文保存在根目录 [LICENSE](LICENSE) 与 [licenses/GPL-2.0.txt](licenses/GPL-2.0.txt)；[licenses/GPL-3.0.txt](licenses/GPL-3.0.txt) 仅作为上述外部上游 ReSukiSU 管理器参考索引保留原文，不适用于本仓库代码。这些许可文本保留原文，不受本项目源码标记覆盖。
 
 ## 外部构建依赖
 
