@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": "CyberNova2333/mumu-resukisu",
+  "visibility": "public",
+  "category": "app",
+  "description": "针对特定版本 MuMu Android 15 x86_64 模拟器的 ReSukiSU Root 镜像组装与单实例安装脚本，写入前会核对原始镜像指纹并保留备份以便回退。",
+  "topics": [
+    "android-emulator",
+    "kernelsu",
+    "resukisu",
+    "image-builder",
+    "mumu",
+    "python",
+    "rollback",
+    "root-installer"
+  ],
+  "homepage": "https://mumu-resukisu.cbnv.me",
+  "license": "GPL-2.0-only",
+  "readme": {
+    "primary": "zh-CN",
+    "languages": [
+      "zh-CN",
+      "en"
+    ]
+  },
+  "docsSite": {
+    "path": "docs-site",
+    "url": "https://docs.cbnv.me/mumu-resukisu/"
+  },
+  "workflows": {
+    "ci": ".github/workflows/checks.yml",
+    "docsPages": ".github/workflows/docs-pages.yml"
+  }
+}

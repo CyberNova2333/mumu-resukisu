@@ -1,6 +1,10 @@
 <h1 align="center">MuMu ReSukiSU</h1>
 
 <p align="center">
+  <strong>简体中文</strong> | <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <strong>面向固定 MuMu 引擎的 Root 适配、离线构建与可回退安装工具</strong>
 </p>
 

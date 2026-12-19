@@ -26,7 +26,7 @@ concurrency:
 
 jobs:
   checks:
-    name: 控制器与构建脚本单元测试
+    name: 运行控制器与构建脚本测试
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
