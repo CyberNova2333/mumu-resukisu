@@ -22,6 +22,10 @@ const pages: Record<string, string> = {
 
 export default defineConfig({
   cleanUrls: true,
+  transformHead({ siteData }) {
+    const base = siteData.base.endsWith('/') ? siteData.base : `${siteData.base}/`
+    return [['script', { src: `${base}anti-claude.js`, 'data-anti-claude': '1' }]]
+  },
   markdown: {
     config: guideLinks(pages),
   },
